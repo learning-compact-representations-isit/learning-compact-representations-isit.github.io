@@ -175,3 +175,8 @@ footer { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10
     margin: 0;
     line-height: 1.5;
 }
+
+#organizers .coordinator-heading {
+    margin-top: 2rem;
+    margin-bottom: 1rem;
+}
