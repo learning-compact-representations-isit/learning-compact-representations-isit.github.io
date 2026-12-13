@@ -1,0 +1,177 @@
+/* ISIT workshop — monochrome theme */
+:root {
+  --text: #171717;
+  --muted: #606060;
+  --rule: #dedede;
+  --background: #fff;
+  --page-width: 1040px;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  max-width: var(--page-width);
+  margin: 0 auto;
+  padding: 0 40px;
+  background: var(--background);
+  color: var(--text);
+  font: 16px/1.7 -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: 4px; }
+a:hover { color: var(--muted); }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--text); outline-offset: 4px; }
+header { padding-top: 54px; }
+.conference {
+  font-size: 15px;
+  color: var(--muted);
+  margin: 0 0 23px;
+}
+h1, h2, h3 { color: var(--text); line-height: 1.25; }
+h1 {
+  font-size: clamp(2.35rem, 5.6vw, 3.65rem);
+  font-weight: 650;
+  letter-spacing: -.045em;
+  margin: 0 0 14px;
+  max-width: 900px;
+  overflow-wrap: anywhere;
+}
+.event-date { font-size: 17px; color: var(--muted); margin: 0 0 37px; }
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 28px;
+  border-top: 2px solid var(--text);
+  border-bottom: 1px solid var(--rule);
+  padding: 14px 0;
+  font-size: 14px;
+  font-weight: 550;
+}
+nav a { text-decoration: none; }
+nav a:hover, nav a:focus-visible { text-decoration: underline; }
+main { padding: 0 0 12px; }
+section {
+  display: grid;
+  grid-template-columns: 225px minmax(0, 1fr);
+  column-gap: 32px;
+  align-items: start;
+  padding: 32px 0;
+  border-bottom: 1px solid var(--rule);
+  scroll-margin-top: 20px;
+}
+section > h2 { grid-column: 1; grid-row: 1; }
+section > :not(h2) { grid-column: 2; }
+section:last-child { border: 0; }
+h2 { font-size: 21px; font-weight: 650; letter-spacing: -.025em; margin: 2px 0 0; }
+h3 { font-size: 1rem; font-weight: 600; margin: 10px 0 3px; }
+p { margin: 0 0 12px; }
+p:last-child { margin-bottom: 0; }
+.dates { margin: 0; max-width: 100%; }
+.dates div { display: grid; grid-template-columns: minmax(0,1fr) auto; gap: 16px; padding: 8px 0; border-bottom: 1px solid var(--rule); }
+.dates div:first-child { padding-top: 0; }
+.dates div:last-child { border: 0; padding-bottom: 0; }
+.dates dd { margin: 0; font-weight: 550; font-variant-numeric: tabular-nums; }
+.speakers { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(160px,100%),1fr)); gap: 28px 20px; }
+.speaker img { width: 140px; max-width: 100%; height: 165px; object-fit: cover; display: block; }
+.speaker p { color: var(--muted); font-size: .9rem; }
+summary { cursor: pointer; font-size: .9rem; text-decoration: underline; text-underline-offset: 3px; }
+.organizers { padding-left: 20px; margin: 0; }
+.organizers li { margin: 4px 0; }
+.table-wrap { overflow-x: auto; min-width: 0; }
+table { width: 100%; border-collapse: collapse; font-size: .95rem; }
+th, td { text-align: left; vertical-align: top; padding: 10px 12px 10px 0; border-bottom: 1px solid var(--rule); }
+th { border-bottom: 1px solid var(--text); }
+footer { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px; padding: 20px 0 36px; border-top: 2px solid var(--text); color: var(--muted); font-size: 13px; }
+@media (max-width: 720px) {
+  body { padding: 0 24px; }
+  header { padding-top: 34px; }
+  .conference { font-size: 14px; margin-bottom: 17px; }
+  .event-date { font-size: 16px; margin-bottom: 27px; }
+  nav { gap: 8px 20px; }
+  section { display: block; padding: 25px 0; }
+  h2 { margin: 0 0 12px; }
+}
+@media (max-width: 400px) {
+  body { padding: 0 18px; }
+  nav { gap: 8px 17px; }
+  .dates div { gap: 10px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}
+@media (min-width: 721px) {
+  section > h2 + * { grid-row: 1; }
+}
+
+/* People: simple portraits, no card backgrounds or borders. */
+.people { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px 24px; align-items: start; }
+.person { min-width: 0; overflow-wrap: anywhere; }
+.portrait { display: block; width: 100%; max-width: 152px; aspect-ratio: 4 / 5; object-fit: cover; object-position: center 30%; background: #f2f2f2; }
+.portrait-placeholder { display: grid; place-items: center; color: #686868; font-size: 12px; border: 1px solid var(--rule); }
+.person h3 { margin: 12px 0 3px; font-size: 16px; }
+.person h3 a { text-decoration: none; }
+.person h3 a:hover { text-decoration: underline; }
+.person .affiliation { color: var(--muted); font-size: 14px; line-height: 1.45; margin: 0 0 8px; }
+.person .talk-title { font-size: 14px; font-weight: 550; line-height: 1.5; margin: 12px 0 5px; }
+.person details { margin-top: 8px; }
+.person summary { font-size: 13px; color: var(--muted); }
+.person details[open] summary { margin-bottom: 10px; }
+.person details h4 { margin: 12px 0 3px; font-size: 13px; }
+.person details p { font-size: 14px; line-height: 1.6; margin: 0 0 10px; }
+.person .role { color: var(--muted); font-size: 13px; margin: 0; }
+.section-content { min-width: 0; }
+.section-content > :last-child { margin-bottom: 0; }
+.section-content ul { padding-left: 20px; margin: 10px 0; }
+@media (max-width: 900px) and (min-width: 721px) { .people { grid-template-columns: repeat(2, minmax(0,1fr)); } }
+@media (max-width: 560px) { .people { grid-template-columns: repeat(2, minmax(0,1fr)); gap: 26px 18px; } }
+@media (max-width: 340px) { .people { grid-template-columns: 1fr; } }
+
+/* grayscale portraits */
+/* .portrait {
+    filter: grayscale(100%);
+} */
+
+/* Call for Papers */
+
+#cfp .topics {
+    margin: 0.6rem 0 1rem;
+    padding: 0;
+    font-size: 0.95rem;
+    line-height: 1.5;
+}
+
+#cfp .topics dt {
+    display: inline;
+    font-weight: 600;
+    color: #171717;
+}
+
+#cfp .topics dt::after {
+    content: ": ";
+}
+
+#cfp .topics dd {
+    display: inline;
+    margin: 0;
+    color: #555555;
+}
+
+#cfp .topics dd::after {
+    content: "";
+    display: block;
+    margin-bottom: 0.5rem;
+}
+
+#cfp .cfp-subsection {
+    border: none;
+    padding: 0;
+    margin-top: 1rem;
+}
+
+#cfp h3 {
+    margin: 0 0 0.4rem;
+}
+
+#cfp p {
+    margin: 0;
+    line-height: 1.5;
+}

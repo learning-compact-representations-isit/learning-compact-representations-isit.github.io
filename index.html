@@ -1,101 +1,230 @@
 <!DOCTYPE html>
-<html lang='en'>
-
+<html lang="en">
 <head>
-    <base href=".">
-    <link rel="shortcut icon" type="image/png" href="assets/favicon.png"/>
-    <link rel="stylesheet" type="text/css" media="all" href="assets/main.css"/>
-    <meta name="description" content="Conference Template">
-    <meta name="resource-type" content="document">
-    <meta name="distribution" content="global">
-    <meta name="KeyWords" content="Conference">
-    <title>Conference Template</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Learning Compact Representations: Structure, Information, and Inference Workshop at the IEEE International Symposium on Information Theory (ISIT 2027).">
+  <title>Compact Representations | ISIT 2027</title>
+  <link rel="stylesheet" href="assets/style.css">
 </head>
-
 <body>
-
-    <div class="banner">
-        <img src="assets/banner.jpg" alt="Conference Template Banner">
-        <div class="top-left">
-            <span class="title1">Conference</span><span class="title2">Template</span> <span class="year">2525</span>
+  <header id="home">
+    <!-- <p class="conference">IEEE International Symposium on Information Theory (ISIT 2027)</p> -->
+    <!-- EDIT: workshop title, date, and venue. -->
+    <h1>Learning Compact Representations: Structure, Information, and Inference</h1>
+    <p class="event-date">Workshop @ <a href="https://2027.ieee-isit.org/">IEEE International Symposium on Information Theory (ISIT) 2027</a></p>
+    <nav aria-label="Main navigation">
+      <a href="#home">Home</a>
+      <a href="#dates">Important Dates</a>
+      <a href="#keynotes">Speakers</a>
+      <a href="#organizers">Organizers</a>
+      <a href="#cfp">Call for Papers</a>
+      <a href="#program">Program &amp; Papers</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+  <main>
+    <section id="about">
+      <h2>About the Workshop</h2>
+      <div class="section-content">
+        <!-- EDIT: actual scope, motivation, date, venue and conference link. -->
+        <p>Discovering and exploiting structure in data is a central challenge in signal processing, statistical inference, and machine learning. Classical transforms, sparse models, and information-theoretic principles have shown how compact representations enable efficient compression, and reliable inference. Today, neural compression, implicit neural representations (INRs), and generative models are extending these ideas to complex, high-dimensional signals, creating new opportunities in computational imaging, inverse problems, and task-oriented communication.
+        </p>
+        <p>
+          Despite this progress, fundamental questions remain about what modern representations learn and when they succeed. How do representation complexity and data structure govern approximation, sampling, and recovery? What are the statistical and computational limits of learned representations? How can information theory help characterize their robustness, generalization, and relevance to downstream tasks? This workshop will bring together researchers across information theory, signal processing, and machine learning to explore the foundations and applications of compact representation learning. By connecting advances in source coding with developments in generative modeling, neural signal representations, and inverse problems, the workshop will introduce ISIT participants to emerging research directions. The program will feature researchers from academia and industry at different career stages, fostering interdisciplinary exchange and collaboration across research communities.
+        </p>
+        <!-- EDIT: add an EDAS submission link here when submissions open. -->
+      </div>
+    </section>
+    <section id="dates">
+      <h2>Important Dates</h2>
+      <!-- EDIT: confirm deadlines and time zone. -->
+      <dl class="dates">
+        <div><dt>Paper submission</dt><dd>February 15, 2027 (Tentative)</dd></div>
+        <div><dt>Notification of acceptance</dt><dd>TBA</dd></div>
+        <div><dt>Camera-ready submission</dt><dd>TBA</dd></div>
+        <div><dt>Workshop date</dt><dd>TBA</dd></div>
+      </dl>
+    </section>
+    <section id="keynotes">
+      <h2>Keynote Speakers</h2>
+      <div class="section-content">
+        <!-- EDIT: these are example slots, not confirmed participants. Duplicate or remove articles as needed.
+             If nobody is confirmed, replace the whole people div with <p>To be announced.</p>. -->
+        <div class="people">
+          <article class="person">
+            <img class="portrait" src="assets/images/ananda.jpg" alt="Keynote Speaker 1" width="152" height="190" loading="lazy">
+            <!-- EDIT: wrap the name in an anchor linking to their personal webpage if desired. -->
+            <h3>Ananda Theertha Suresh</h3>
+            <p class="affiliation">Google Research</p>
+            <p class="talk-title">Talk title to be announced</p>
+            <details>
+              <summary>Abstract and biography</summary>
+              <h4>Abstract</h4>
+              <p>To be announced.</p>
+              <h4>Biography</h4>
+              <p>To be announced.</p>
+            </details>
+          </article>
+          <article class="person">
+            <img class="portrait" src="assets/images/deniz.jpg" alt="Keynote Speaker 2" width="152" height="190" loading="lazy">
+            <!-- EDIT: wrap the name in an anchor linking to their personal webpage if desired. -->
+            <h3>Deniz Gündüz</h3>
+            <p class="affiliation">Imperial College London</p>
+            <p class="talk-title">Talk title to be announced</p>
+            <details>
+              <summary>Abstract and biography</summary>
+              <h4>Abstract</h4>
+              <p>To be announced.</p>
+              <h4>Biography</h4>
+              <p>To be announced.</p>
+            </details>
+          </article>
         </div>
-        <div class="bottom-right">
-            June 31, 2525 <br> University Name, and City Maybe
+      </div>
+    </section>
+    <section id="speakers">
+      <h2>Invited Speakers</h2>
+      <div class="section-content">
+        <!-- EDIT: these are example slots, not confirmed participants. Duplicate or remove articles as needed.
+             If nobody is confirmed, replace the whole people div with <p>To be announced.</p>. -->
+        <div class="people">
+          <article class="person">
+            <img class="portrait" src="assets/images/ajil.jpeg" alt="Invited Speaker 1" width="152" height="190" loading="lazy">
+            <!-- EDIT: wrap the name in an anchor linking to their personal webpage if desired. -->
+            <h3>Ajil Jalal</h3>
+            <p class="affiliation">WisprFlow</p>
+            <p class="talk-title">Talk title to be announced</p>
+            <details>
+              <summary>Abstract and biography</summary>
+              <h4>Abstract</h4>
+              <p>To be announced.</p>
+              <h4>Biography</h4>
+              <p>To be announced.</p>
+            </details>
+          </article>
+          <article class="person">
+            <img class="portrait" src="assets/images/zahra.png" alt="Invited Speaker 2" width="152" height="190" loading="lazy">
+            <!-- EDIT: wrap the name in an anchor linking to their personal webpage if desired. -->
+            <h3>Zahra Kadkhodaie</h3>
+            <p class="affiliation">MIT CSAIL</p>
+            <p class="talk-title">Talk title to be announced</p>
+            <details>
+              <summary>Abstract and biography</summary>
+              <h4>Abstract</h4>
+              <p>To be announced.</p>
+              <h4>Biography</h4>
+              <p>To be announced.</p>
+            </details>
+          </article>
         </div>
-    </div>
+      </div>
+    </section>
+    <section id="organizers">
+      <h2>Organizers</h2>
+      <div class="section-content">
+        <!-- EDIT: these are example slots, not confirmed participants. Duplicate or remove articles as needed.
+             If nobody is confirmed, replace the whole people div with <p>To be announced.</p>. -->
+        <div class="people">
+          <article class="person">
+            <img class="portrait" src="assets/images/shirin_upenn.jpg" alt="Organizer 1" width="152" height="190" loading="lazy">
+            <!-- EDIT: wrap the name in an anchor linking to their personal webpage if desired. -->
+            <h3>Shirin Saeedi Bidokhti</h3>
+            <p class="affiliation">University of Pennsylvania</p>
+          </article>
+          <article class="person">
+            <img class="portrait" src="assets/images/shirin_rutgers.jpg" alt="Organizer 2" width="152" height="190" loading="lazy">
+            <!-- EDIT: wrap the name in an anchor linking to their personal webpage if desired. -->
+            <h3>Shirin Jalali</h3>
+            <p class="affiliation">Rutgers University</p>
+          </article>
+          <article class="person">
+            <img class="portrait" src="assets/images/elza.jpeg" alt="Organizer 3" width="152" height="190" loading="lazy">
+            <!-- EDIT: wrap the name in an anchor linking to their personal webpage if desired. -->
+            <h3>Elza Erkip</h3>
+            <p class="affiliation">New York University</p>
+          </article>
+        </div>
+      </div>
+    </section>
 
-    <table class="navigation">
-        <tr>
-            <td class="navigation">
-                <a class="current" title="Conference Home Page" href=".">Home</a>
-            </td>
-            <td class="navigation">
-                <a title="Register for the Conference" href="registration">Registration</a>
-            </td>
-            <td class="navigation">
-                <a title="Conference Program" href="program">Program</a> 
-            </td>
-            <td class="navigation">
-                <a title="Directions to the Conference" href="directions">Directions</a>
-            </td>
-            <td class="navigation">
-                <a title="Conference Flyer" href="flyer">Flyer</a>
-            </td>
-        </tr>
-    </table>
+    <section id="cfp">
+      <h2>Call for Papers</h2>
 
-    <h2>What is This Website?</h2>
-    <p>
-        This website is a template that you could use for a (small) academic conference. 
-        It&rsquo;s got a page for registration, where you can embed a Google Form or some other way for participants to register.
-        It&rsquo;s got a program page to list the schedule for the conference.
-        It&rsquo;s got a directions page to add a bunch of instructions how to get to the conference.
-        It&rsquo;s got a page to put up the flyers and other promotional materials for folks to download.
-    </p>
-    <p>
-        You can use this template by cloning all the files from this
-        <a target="_blank" href="https://github.com/mikepierce/conference-website-template">GitHub repo here</a>.
-        This template was created from a website I made for 
-        <a target="_blank" href="http://math.ucr.edu/~mathconn/">MathConnections 2019</a>,
-        in case you want to see an example of this template being used in the wild.
-    </p>
-    <p>
-        This paragraph is just some filler text to give the homepage some volume:
-        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vestibulum dignissim et est et euismod. Fusce et metus tempus, pellentesque ex at, convallis nulla. Ut fringilla commodo tincidunt. Fusce sed est eu massa placerat iaculis eu at mauris. Nullam ut mollis nisi, quis malesuada risus. Interdum et malesuada fames ac ante ipsum primis in faucibus. Nam ipsum tortor, suscipit non tincidunt vel, bibendum in libero. Nulla facilisi. Pellentesque vitae neque metus. Cras quis est pharetra, vestibulum nisl et, viverra ipsum. Etiam porta dignissim purus, quis tempor metus volutpat eu. Praesent pulvinar libero eget purus tincidunt finibus.
-    </p>
+      <div class="section-content">
 
-    <h2>Organizers</h2>
-    <p>
-        Here&rsquo;s a good place to list the organizers and sponsors of the conference,
-        as well as list contact information for the organizers,
-        and show off the logos of the sponsors.
-        It looks like his conference was sponsored by kittens!
-    </p>
-    <table class="sponsors">
-        <tr>
-            <td class="sponsor">
-                <a href="http://www.eyebleach.me/">
-                    <img src="assets/kitten1.jpg" alt="First Sponsor Name">
-                </a>
-            </td>
-            <td class="sponsor">
-                <a href="http://www.eyebleach.me/">
-                    <img src="assets/kitten2.jpg" alt="Second Sponsor Name" style="width: 80%">
-                </a>
-            </td>
-            <td class="sponsor">
-                <a href="http://www.eyebleach.me/">
-                    <img src="assets/kitten3.jpg" alt="Third Sponsor Name">
-                </a>
-            </td>
-        </tr>
-    </table>
+        <h3>Topics of Interest</h3>
 
-    <footer>
-        &copy; Conference Organizers
-        &nbsp;|&nbsp; Design by <a href="https://github.com/mikepierce">Mike Pierce</a>
-    </footer>
+        <dl class="topics">
 
+          <dt>Foundations of representation learning</dt>
+          <dd>
+            Rate–distortion theory, information bottleneck,
+            rate–distortion–perception tradeoffs, and generalization.
+          </dd>
+
+          <dt>Neural representations and architectural priors</dt>
+          <dd>
+            Implicit neural representations, neural fields,
+            coordinate-based networks, and untrained neural
+            network priors.
+          </dd>
+
+          <dt>Learning-based compression and generative models</dt>
+          <dd>
+            Neural image, video, and multimodal compression;
+            neural source coding; generative compression;
+            diffusion models; and learned generative priors.
+          </dd>
+
+          <dt>Inductive biases and theoretical foundations</dt>
+          <dd>
+            Representation complexity, expressivity, approximation,
+            regularization, generalization, and implicit biases
+            of learned models.
+          </dd>
+
+          <dt>Applications of compact representations</dt>
+          <dd>
+            Inverse problems in computational imaging,
+            signal reconstruction, and generative modeling.
+          </dd>
+
+        </dl>
+
+        <div class="cfp-subsection">
+          <h3>Submission Guidelines</h3>
+          <p>Submission details will be announced.</p>
+        </div>
+
+        <div class="cfp-subsection">
+          <h3>Student Support</h3>
+          <p>
+            Partial financial support is available for student
+            participants. Further details on eligibility and
+            the application process will be announced.
+          </p>
+        </div>
+
+      </div>
+    </section>
+    <section id="papers">
+      <h2>Accepted Papers</h2>
+      <p>To be announced.</p>
+      <!-- EDIT: list paper titles, authors and links when available. -->
+    </section>
+    <!-- <section id="contact"> -->
+      <!-- <h2>Contact</h2> -->
+      <!-- <div class="section-content"> -->
+        <!-- <p>Contact information will be announced here.</p> -->
+        <!-- EDIT: add email using a mailto link. -->
+        <!-- <p><strong>Webmaster:</strong> To be announced.</p> -->
+      <!-- </div> -->
+    <!-- </section> -->
+  </main>
+  <footer>
+    <span>ISIT 2027 Workshop</span>
+    <a href="#home">Back to top</a>
+  </footer>
 </body>
 </html>
-
