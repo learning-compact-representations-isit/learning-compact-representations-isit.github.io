@@ -35,7 +35,7 @@ h1 {
   max-width: 900px;
   overflow-wrap: anywhere;
 }
-.event-date { font-size: 17px; color: var(--muted); margin: 0 0 37px; }
+.event-date { font-size: 12px; color: var(--muted); margin: 0 0 37px; }
 nav {
   display: flex;
   flex-wrap: wrap;
