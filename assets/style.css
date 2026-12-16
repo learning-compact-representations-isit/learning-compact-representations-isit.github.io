@@ -225,3 +225,16 @@ footer { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10
     color: #777;
     margin-top: 0.15rem;
 }
+
+#cfp .cfp-subsection {
+    border-top: 1px solid var(--rule);
+    margin-top: 0.5rem;
+    padding-top: 1.0rem;
+}
+
+#cfp .section-content h2 {
+    font-size: 1.15rem;
+    font-weight: 800;
+    margin-top: 0;
+    margin-bottom: 0.25rem;
+}
