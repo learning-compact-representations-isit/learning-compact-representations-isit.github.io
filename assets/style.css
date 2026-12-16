@@ -238,3 +238,14 @@ footer { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10
     margin-top: 0;
     margin-bottom: 0.25rem;
 }
+
+.submission-list {
+    list-style-type: disc;
+    padding-left: 1.25rem;
+    margin: 0.75rem 0;
+}
+
+.submission-list li {
+    margin-bottom: 0.75rem;
+    padding-left: 0.25rem;
+}
